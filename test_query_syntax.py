@@ -2,7 +2,7 @@
 
 import unittest
 
-from query_syntax import MAX_INT, fuzzify, parse_filters, parse_hardiness
+from query_syntax import MAX_INT, drop_stopwords, fuzzify, parse_filters, parse_hardiness
 
 
 class ParseFiltersTests(unittest.TestCase):
@@ -57,6 +57,22 @@ class FuzzifyTests(unittest.TestCase):
 
     def test_non_ascii_letters_count(self):
         self.assertEqual(fuzzify("Žltá"), "Žltá~1")
+
+
+class DropStopwordsTests(unittest.TestCase):
+    def test_stand_alone_stop_words_are_removed(self):
+        self.assertEqual(drop_stopwords("plants for sore throat"), "plants sore throat")
+        self.assertEqual(drop_stopwords("edible plants for clay soil"), "edible plants clay soil")
+
+    def test_operators_phrases_and_syntax_stay(self):
+        text = 'fir AND NOT "plants for fir" +the -of name:for abies*'
+        self.assertEqual(drop_stopwords(text), 'fir AND NOT "plants for fir" +the -of name:for abies*')
+
+    def test_only_stop_words_are_left_unchanged(self):
+        self.assertEqual(drop_stopwords("the of"), "the of")
+
+    def test_uppercase_stop_word_is_dropped_but_operators_are_not(self):
+        self.assertEqual(drop_stopwords("Plants FOR OR cough"), "Plants OR cough")
 
 
 class HardinessTests(unittest.TestCase):

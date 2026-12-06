@@ -81,6 +81,29 @@ class LuceneIndexTests(unittest.TestCase):
         self.assertEqual(self.hits("edible fruit shade"), 5)          # Rosemary has none of them
         self.assertEqual(self.names("edible fruit shade", operator="and"), ["Fragaria vesca"])
 
+    def test_and_ignores_stop_words(self):
+        # "for" is in no name field: without the stop-word filter the AND query had no hit
+        self.assertEqual(self.hits("edible fruit for shade", operator="and"), 1)
+        self.assertEqual(self.names("edible fruit for shade", operator="and"), ["Fragaria vesca"])
+
+    def test_auto_is_or_with_all_words_first(self):
+        auto = self.searcher.search("edible fruit shade", 10, operator="auto")
+        self.assertEqual(auto["hits"], 5)                              # same hits as OR
+        self.assertEqual(auto["results"][0]["latin_name"], "Fragaria vesca")   # has all three words
+        self.assertFalse(auto["fuzzy_fallback"])
+
+    def test_auto_repairs_a_typo_only_when_nothing_matches(self):
+        typo = self.searcher.search("rosmarnus offcinalis", 10, operator="auto")
+        self.assertTrue(typo["fuzzy_fallback"])
+        self.assertEqual(typo["results"][0]["latin_name"], "Rosmarinus officinalis")
+        self.assertEqual(self.searcher.search("rosmarnus offcinalis", 10)["hits"], 0)   # OR: nothing
+        right = self.searcher.search("rosemary", 10, operator="auto")
+        self.assertFalse(right["fuzzy_fallback"])
+        self.assertEqual(right["results"][0]["latin_name"], "Rosmarinus officinalis")
+
+    def test_auto_keeps_filters(self):
+        self.assertEqual(self.names("fruit family:Rosaceae", operator="auto"), ["Fragaria vesca"])
+
     def test_boolean_operators(self):
         self.assertEqual(sorted(self.names("nitrogen fixing")), ["Robinia pseudoacacia", "Trifolium repens"])
         self.assertEqual(self.names("nitrogen fixing -tree"), ["Trifolium repens"])

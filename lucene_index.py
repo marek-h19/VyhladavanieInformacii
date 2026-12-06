@@ -28,7 +28,7 @@ import time
 from collections import OrderedDict
 
 from extractor import strip_references
-from query_syntax import fuzzify, parse_filters, parse_hardiness
+from query_syntax import drop_stopwords, fuzzify, parse_filters, parse_hardiness
 
 DATA_DIR = "data"
 PLANTS_WIKI_PATH = os.path.join(DATA_DIR, "joined", "plants_wiki.tsv")
@@ -82,7 +82,8 @@ from org.apache.lucene.index import (DirectoryReader, IndexWriter,          # no
 from org.apache.lucene.queryparser.classic import (MultiFieldQueryParser,   # noqa: E402
                                                    QueryParser, QueryParserBase)
 from org.apache.lucene.search import (BooleanClause, BooleanQuery,          # noqa: E402
-                                      IndexSearcher, MatchAllDocsQuery, TermQuery)
+                                      BoostQuery, IndexSearcher, MatchAllDocsQuery,
+                                      TermQuery)
 from org.apache.lucene.store import FSDirectory                             # noqa: E402
 
 # ---------------------------------------------------------------- field design
@@ -215,6 +216,17 @@ def _parse_with(parser, text):
     raise error
 
 
+COORD_BOOST = 3.0     # weight of the "all words" clause of operator "auto"
+
+
+def _boost(query, factor):
+    """BoostQuery(query, factor) for PyLucene (Python float) and for JPype (Java float)."""
+    try:
+        return BoostQuery(query, float(factor))
+    except TypeError:
+        return BoostQuery(query, JFloat(float(factor)).floatValue())
+
+
 class Searcher:
     """Opens the index and answers queries (the 'new index' of the application)."""
 
@@ -260,12 +272,31 @@ class Searcher:
             return TermQuery(Term(spec[1], spec[2]))
         return IntPoint.newRangeQuery(spec[1], spec[2], spec[3])
 
+    def _auto(self, text):
+        """operator "auto": every document with at least one word is a hit (OR), and documents
+        that have ALL the words get the AND query on top, boosted by COORD_BOOST. A plant that
+        merely has one of three words in a name no longer beats one that has all three."""
+        any_words = self._parse(text, "or")
+        if len(text.split()) < 2:
+            return any_words
+        builder = BooleanQuery.Builder()
+        builder.add(any_words, BooleanClause.Occur.SHOULD)
+        builder.add(_boost(self._parse(text, "and"), COORD_BOOST), BooleanClause.Occur.SHOULD)
+        return builder.build()
+
     def build_query(self, text, operator="or", fuzzy=False):
-        """Lucene Query for the text (free text + filters, see query_syntax.py)."""
+        """Lucene Query for the text (free text + filters, see query_syntax.py).
+        operator: "or" (any word), "and" (all words) or "auto" (any word, all words first)."""
         text, filters = parse_filters(text)
+        text = drop_stopwords(text)
         if fuzzy:
             text = fuzzify(text)
-        main = self._parse(text, operator) if text else MatchAllDocsQuery()
+        if not text:
+            main = MatchAllDocsQuery()
+        elif operator == "auto":
+            main = self._auto(text)
+        else:
+            main = self._parse(text, operator)
         if not filters:
             return main
         builder = BooleanQuery.Builder()
@@ -276,7 +307,18 @@ class Searcher:
 
     # -- searching
     def search(self, text, k=10, operator="or", fuzzy=False):
-        """dict(query, hits, results=[dict(rank, score, doc_id, latin_name, ...)])"""
+        """dict(query, hits, results=[dict(rank, score, doc_id, latin_name, ...)], fuzzy_fallback).
+        With operator "auto" a query without any hit is repeated with fuzzy words (a typo
+        is corrected the way a web search engine does it); fuzzy_fallback tells it."""
+        outcome = self._search(text, k, operator, fuzzy)
+        if operator == "auto" and not fuzzy and outcome["hits"] == 0:
+            retry = self._search(text, k, operator, True)
+            if retry["hits"]:
+                retry["fuzzy_fallback"] = True
+                return retry
+        return outcome
+
+    def _search(self, text, k, operator, fuzzy):
         query = self.build_query(text, operator, fuzzy)
         top = self.searcher.search(query, k)
         stored = self.searcher.storedFields()
@@ -290,7 +332,7 @@ class Searcher:
                             "wiki_title": doc.get("wiki_title") or "",
                             "status": doc.get("status") or ""})
         return {"query": str(query.toString()), "hits": int(self.searcher.count(query)),
-                "results": results}
+                "results": results, "fuzzy_fallback": False}
 
     def explain(self, text, doc_id, operator="or", fuzzy=False):
         """Lucene's score explanation (BM25 factors) of one document for the query."""

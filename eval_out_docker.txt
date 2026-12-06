@@ -1,0 +1,339 @@
+
+===== Query 1: okra (common name) =====
+
+Relevant (rule over PFAF data): Abelmoschus esculentus = 2; another plant with 'okra' in a name = 1; 2 plants of 8322 are relevant.
+
+^ # ^ Google (site:pfaf.org) ^ pfaf.org search bar ^ old index ^ Lucene OR ^ Lucene auto ^
+| 1 | Abelmoschus esculentus ✔✔ | Abelmoschus esculentus ✔✔ | Abelmoschus moschatus ✔ | Abelmoschus esculentus ✔✔ | Abelmoschus esculentus ✔✔ |
+| 2 | Abelmoschus moschatus ✔ | Abelmoschus moschatus ✔ | Abelmoschus esculentus ✔✔ | Abelmoschus moschatus ✔ | Abelmoschus moschatus ✔ |
+| 3 | Opuntia erinacea | [not crawled] Viola pinnata | Corchorus olitorius | Capsicum annuum | Capsicum annuum |
+| 4 | Opuntia macrorhiza | capsicum (genus) | Capsicum annuum | Corchorus olitorius | Corchorus olitorius |
+| 5 | Opuntia littoralis | Opuntia erinacea | Viola keiskei | Plectranthus rotundifolius | Plectranthus rotundifolius |
+
+Hits: google 9 shown, pfaf.org bar About 365 results, pfaf.org name search 2, old 68, Lucene OR 68, AND 68, fuzzy 81, auto 68.
+
+===== Query 2: silver fir (common name (wiki)) =====
+
+Relevant (rule over PFAF data): Abies alba = 2; another plant with 'silver fir' in a name = 1; 4 plants of 8322 are relevant.
+
+^ # ^ Google (site:pfaf.org) ^ pfaf.org search bar ^ old index ^ Lucene OR ^ Lucene auto ^
+| 1 | [page] Abies alba - Silver Fir. A… | [page] abies-alba-silver-fir-an-e… | Abies alba ✔✔ | Abies alba ✔✔ | Abies alba ✔✔ |
+| 2 | Abies alba ✔✔ | Abies alba ✔✔ | Abies amabilis ✔ | Abies amabilis ✔ | Abies amabilis ✔ |
+| 3 | Abies amabilis ✔ | Abies amabilis ✔ | Abies firma | Abies lasiocarpa | Abies grandis ✔ |
+| 4 | Abies amabilis (duplicate) | Abies amabilis (duplicate) | Rubus parcifrondifer | Pseudotsuga menziesii | Abies pindrow ✔ |
+| 5 | [page] Christmas Plants | Abies sibirica | Abies nordmanniana | Cylindropuntia echinocarpa | Abies veitchii |
+
+Hits: google 10 shown, pfaf.org bar About 180 results, pfaf.org name search 2, old 117, Lucene OR 145, AND 8, fuzzy 187, auto 145.
+
+===== Query 3: rosemary (common name, many meanings) =====
+
+Relevant (rule over PFAF data): Rosmarinus officinalis = 2; another plant with 'rosemary' in a name = 1; 7 plants of 8322 are relevant.
+
+^ # ^ Google (site:pfaf.org) ^ pfaf.org search bar ^ old index ^ Lucene OR ^ Lucene auto ^
+| 1 | Rosmarinus officinalis ✔✔ | Rosmarinus officinalis ✔✔ | Conradina verticillata ✔ | Rosmarinus officinalis ✔✔ | Rosmarinus officinalis ✔✔ |
+| 2 | Conradina verticillata ✔ | Conradina verticillata ✔ | Poliomintha incana ✔ | Conradina verticillata ✔ | Conradina verticillata ✔ |
+| 3 | [page] Rosmarinus officinalis – N… | Ledum palustre ✔ | Andromeda glaucophylla ✔ | Andromeda glaucophylla ✔ | Andromeda glaucophylla ✔ |
+| 4 | conradina (genus) ✔ | Andromeda polifolia ✔ | Rosmarinus officinalis ✔✔ | Ledum palustre ✔ | Ledum palustre ✔ |
+| 5 | Ledum palustre ✔ | Conradina verticillata (duplicate) | Andromeda polifolia ✔ | Andromeda polifolia ✔ | Andromeda polifolia ✔ |
+
+Hits: google 9 shown, pfaf.org bar About 168 results, pfaf.org name search 6, old 14, Lucene OR 17, AND 17, fuzzy 17, auto 17.
+
+===== Query 4: nitrogen fixing hedge (uses, several words) =====
+
+Relevant (rule over PFAF data): text says it fixes nitrogen AND hedge is in the uses/summary; 95 plants of 8322 are relevant.
+
+^ # ^ Google (site:pfaf.org) ^ pfaf.org search bar ^ old index ^ Lucene OR ^ Lucene auto ^
+| 1 | Colutea istria ✔ | Genista hispanica ✔ | Calicotome spinosa ✔ | Sisymbrium officinale | Vicia sativa leucosperma |
+| 2 | Caragana gerardiana ✔ | Elaeagnus multiflora ✔ | Colutea x media ✔ | Calystegia sepium | Vicia sativa |
+| 3 | [page] Alfalfa, Lucerne Medicago … | Colutea istria ✔ | Calicotome villosa ✔ | Melilotus albus | Medicago sativa ✔ |
+| 4 | Prosopis chilensis ✔ | Elaeagnus umbellata ✔ | Caragana brevispina ✔ | Gratiola officinalis | Ulex europaeus ✔ |
+| 5 | Elaeagnus umbellata ✔ | Caragana arborescens ✔ | Caragana gerardiana ✔ | Stachys sylvatica | Caragana arborescens ✔ |
+
+Hits: google 9 shown, pfaf.org bar About 223 results, pfaf.org name search 0, old 1408, Lucene OR 1578, AND 105, fuzzy 1533, auto 1578.
+
+===== Query 5: edible fruit shade tolerant (uses + condition) =====
+
+Relevant (rule over PFAF data): edibility rating >= 3, fruit in the edible uses, care says semi-shade or full shade; 720 plants of 8322 are relevant.
+
+^ # ^ Google (site:pfaf.org) ^ pfaf.org search bar ^ old index ^ Lucene OR ^ Lucene auto ^
+| 1 | [page] Alternative fruits tempera… | [page] cmspage 74 | Podocarpus salignus | Averrhoa carambola | Averrhoa carambola |
+| 2 | Vaccinium myrtillus ✔ | [page] planting-for-a-mediterrane… | Podocarpus alpinus | Lardizabala biternata ✔ | Lardizabala biternata ✔ |
+| 3 | [page] Edible Shrubs | Prumnopitys andina ✔ | Rubus adenotrichus | Actinidia deliciosa ✔ | Actinidia deliciosa ✔ |
+| 4 | [page] Checklist of plants suitab… | [not crawled] Ribes luridum | Pyrus pyrifolia culta ✔ | Cirsium edule | Ficus carica |
+| 5 | Mahonia gracilipes | Ribes ambiguum | Escontria chiotilla ✔ | Ficus carica | Garcinia mangostana ✔ |
+
+Hits: google 10 shown, pfaf.org bar About 3,880 results, pfaf.org name search 0, old 8318, Lucene OR 8318, AND 1837, fuzzy 8318, auto 8318.
+
+===== Query 6: wound healing poultice (medicinal use) =====
+
+Relevant (rule over PFAF data): medicinal uses mention a poultice for wounds, cuts, ulcers, sores or boils, or wound healing; 844 plants of 8322 are relevant.
+
+^ # ^ Google (site:pfaf.org) ^ pfaf.org search bar ^ old index ^ Lucene OR ^ Lucene auto ^
+| 1 | Symphytum officinale ✔ | Symphytum officinale ✔ | Croton salutaris ✔ | Barbarea vulgaris ✔ | Symphytum officinale ✔ |
+| 2 | [page] Useful Edible Weeds | Geranium viscosissimum ✔ | Croton palanostigma ✔ | Prunella vulgaris ✔ | Dioscorea bulbifera ✔ |
+| 3 | panax (genus) ✔ | Ferocactus viridescens ✔ | Croton lechleri ✔ | Commiphora myrrha | Plantago major ✔ |
+| 4 | Dysphania anthelmintica ✔ | Dysphania anthelmintica ✔ | Vasconcellea x heilbornii ✔ | Symphytum officinale ✔ | Cissus quadrangularis ✔ |
+| 5 | Dioscorea bulbifera ✔ | Zea mays ✔ | Anogeissus leiocarpa ✔ | Anthyllis vulneraria ✔ | Aloe ferox ✔ |
+
+Hits: google 10 shown, pfaf.org bar About 42 results, pfaf.org name search 0, old 999, Lucene OR 1436, AND 56, fuzzy 5217, auto 1436.
+
+===== Query 7: rosmarnus (typo in a name) =====
+
+Relevant (rule over PFAF data): Rosmarinus officinalis = 2; another Rosmarinus = 1; 1 plants of 8322 are relevant.
+
+^ # ^ Google (site:pfaf.org) ^ pfaf.org search bar ^ old index ^ Lucene OR ^ Lucene auto ^
+| 1 | Rosmarinus officinalis ✔✔ | Rosmarinus officinalis ✔✔ |  |  | Rosmarinus officinalis ✔✔ |
+| 2 | [page] Rosmarinus officinalis – N… | [page] rosmarinus-officinalis |  |  |  |
+| 3 | [page] Pfaf Plant Search | [not crawled] Salvia+rosmarinus |  |  |  |
+| 4 | [page] Pfaf Plant Search | [not crawled] Rosmarinus+officina… |  |  |  |
+| 5 | [page] Plants For A Future's Summ… | Thymus piperella |  |  |  |
+
+Hits: google 9 shown, pfaf.org bar About 66 results, pfaf.org name search 0, old 0, Lucene OR 0, AND 0, fuzzy 1, auto 1 (after the fuzzy fallback).
+
+===== Query 8: drought tolerant ground cover (natural language, condition) =====
+
+Relevant (rule over PFAF data): text mentions drought and ground cover; 321 plants of 8322 are relevant.
+
+^ # ^ Google (site:pfaf.org) ^ pfaf.org search bar ^ old index ^ Lucene OR ^ Lucene auto ^
+| 1 | [page] Checklist of plants suitab… | [page] cmspage 258 | Brachyglottis Dunedin Hybrids ✔ | Glechoma hederacea | Calopogonium mucunoides |
+| 2 | [page] Plants suitable for ground… | [page] cmspage 81 | Hebe 'Great Orme' ✔ | Aegopodium podagraria | Aspidistra elatior ✔ |
+| 3 | [page] Plants suitable for ground… | [page] cmspage 261 | Lonicera nitida ✔ | Symphytum grandiflorum | Stenotaphrum secundatum ✔ |
+| 4 | [page] Ground cover plants | [page] cmspage 256 | Ballota pseudodictamnus ✔ | Calopogonium mucunoides | Sphagneticola trilobata ✔ |
+| 5 | [page] Checklist of plants suitab… | [page] cmspage 250 | Sedum anacampseros ✔ | Epigaea repens | Cynodon dactylon ✔ |
+
+Hits: google 9 shown, pfaf.org bar About 1,090 results, pfaf.org name search 0, old 4989, Lucene OR 6057, AND 544, fuzzy 5812, auto 6057.
+
+===== Query 9: plants for sore throat (natural language, medicinal) =====
+
+Relevant (rule over PFAF data): medicinal uses mention sore throat; 259 plants of 8322 are relevant.
+
+^ # ^ Google (site:pfaf.org) ^ pfaf.org search bar ^ old index ^ Lucene OR ^ Lucene auto ^
+| 1 | andrographis (genus) ✔ | Daphne odora ✔ | Ciliosemina pedunculata ✔ | Primula pauciflora | Saccharum officinarum ✔ |
+| 2 | Eucalyptus pauciflora niphophila ✔ | [page] medicinaluses.aspx | Baphicacanthus cusia ✔ | Saccharum officinarum ✔ | Borassus akeassii ✔ |
+| 3 | Eucalyptus camaldulensis ✔ | Ciliosemina pedunculata ✔ | Pedicularis canadensis ✔ | Borassus akeassii ✔ | Cajanus cajan ✔ |
+| 4 | Eucalyptus urnigera ✔ | Trema orientalis ✔ | Myrianthus arboreus ✔ | Cajanus cajan ✔ | Lawsonia inermis ✔ |
+| 5 | Eucalyptus delegatensis ✔ | Rohdea japonica ✔ | Campanula trachelium ✔ | Lawsonia inermis ✔ | Borassus aethiopum ✔ |
+
+Hits: google 9 shown, pfaf.org bar About 287 results, pfaf.org name search 0, old 8318, Lucene OR 8319, AND 306, fuzzy 8319, auto 8319.
+
+===== Query 10: edible plants for clay soil (natural language, condition) =====
+
+Relevant (rule over PFAF data): edibility rating >= 4 and the page says it grows in heavy (clay) soils; 755 plants of 8322 are relevant.
+
+^ # ^ Google (site:pfaf.org) ^ pfaf.org search bar ^ old index ^ Lucene OR ^ Lucene auto ^
+| 1 | Crataegus atrosanguinea | Pyrus acidula | Tragopogon crocifolius | Cirsium edule | Cirsium edule |
+| 2 | [page] designing edible ornamenta… | Crataegus atrosanguinea | Tragopogon hispanica | Amaranthus tricolor | Amaranthus tricolor |
+| 3 | Ricinus communis | [page] planting-for-a-mediterrane… | Melichrus urceolatus | Amaranthus mangostanus | Amaranthus mangostanus |
+| 4 | [page] Use the PFAF Database to C… | Rubus magnificus | Sisymbrium crassifolium | Amaranthus polygamus | Amaranthus polygamus |
+| 5 | Amelanchier interior | [page] cmspage 154 | Scandix grandiflora | Ficus carica ✔ | Ficus carica ✔ |
+
+Hits: google 9 shown, pfaf.org bar About 15,300 results, pfaf.org name search 0, old 8318, Lucene OR 8319, AND 5072, fuzzy 8319, auto 8319.
+
+===== Query 11: edible leaves for salad (natural language, uses) =====
+
+Relevant (rule over PFAF data): edibility rating >= 3 and the edible uses mention leaves and salad; 494 plants of 8322 are relevant.
+
+^ # ^ Google (site:pfaf.org) ^ pfaf.org search bar ^ old index ^ Lucene OR ^ Lucene auto ^
+| 1 | [page] Alternative Edible Leaves | [page] cmspage 37 | Valerianella eriocarpa ✔ | Sanguisorba minor ✔ | Sanguisorba minor ✔ |
+| 2 | [page] Winter Salads | [page] cmspage 39 | Lavatera thuringiaca ✔ | Cirsium edule | Valerianella eriocarpa ✔ |
+| 3 | Lactuca sativa ✔ | Sanguisorba minor ✔ | Valerianella locusta ✔ | Valerianella eriocarpa ✔ | Valerianella locusta ✔ |
+| 4 | Eruca vesicaria ✔ | Valerianella eriocarpa ✔ | Fedia cornucopiae | Valerianella locusta ✔ | Eruca vesicaria ✔ |
+| 5 | [page] The Edible Lawn | [page] cmspage 72 | Eruca vesicaria sativa ✔ | Musa acuminata | Malva neglecta ✔ |
+
+Hits: google 9 shown, pfaf.org bar About 1,070 results, pfaf.org name search 0, old 7192, Lucene OR 7327, AND 834, fuzzy 6654, auto 7327.
+
+===== Query 12: plants for cough (natural language, medicinal) =====
+
+Relevant (rule over PFAF data): medicinal uses mention cough; 758 plants of 8322 are relevant.
+
+^ # ^ Google (site:pfaf.org) ^ pfaf.org search bar ^ old index ^ Lucene OR ^ Lucene auto ^
+| 1 | pilosella (genus) ✔ | Marrubium vulgare ✔ | Ligusticum filicinum ✔ | Hyssopus officinalis ✔ | Hyssopus officinalis ✔ |
+| 2 | Pilosella officinarum ✔ | [not crawled] Disporopsis | Pinguicula vulgaris ✔ | Marrubium vulgare ✔ | Marrubium vulgare ✔ |
+| 3 | Pinguicula vulgaris ✔ | Pilosella officinarum ✔ | Pilosella officinarum ✔ | Tussilago farfara ✔ | Tussilago farfara ✔ |
+| 4 | Marrubium vulgare ✔ | Solanecio biafrae ✔ | Adenophora verticillata ✔ | Dyssodia papposa ✔ | Dyssodia papposa ✔ |
+| 5 | Saponaria officinalis ✔ | Pilosella officinarum (duplicate) | Carapichea ipecacuanha ✔ | Primula tetrandra ✔ | Primula tetrandra ✔ |
+
+Hits: google 9 shown, pfaf.org bar About 1,160 results, pfaf.org name search 0, old 8318, Lucene OR 8319, AND 768, fuzzy 8319, auto 8319.
+
+===== Query 13: dye plants (short, uses) =====
+
+Relevant (rule over PFAF data): the other uses mention a dye; 1378 plants of 8322 are relevant.
+
+^ # ^ Google (site:pfaf.org) ^ pfaf.org search bar ^ old index ^ Lucene OR ^ Lucene auto ^
+| 1 | [not crawled] Isatis tinctoria Wo… | Indigofera tinctoria ✔ | Mercurialis leiocarpa ✔ | Indigofera tinctoria ✔ | Indigofera tinctoria ✔ |
+| 2 | Alkanna tinctoria ✔ | [page] otheruses.aspx | Baphicacanthus cusia ✔ | Alkanna tinctoria ✔ | Alkanna tinctoria ✔ |
+| 3 | Indigofera tinctoria ✔ | [not crawled] Isatis+tinctoria | Rhamnus saxatilis ✔ | Lawsonia inermis ✔ | Lawsonia inermis ✔ |
+| 4 | Genista tinctoria ✔ | [page] cmspage 252 | Erodium hirtum ✔ | Bixa orellana ✔ | Bixa orellana ✔ |
+| 5 | indigofera (genus) ✔ | [not crawled] Indigofera+anil | Coreopsis calliopsidea ✔ | Reseda luteola ✔ | Reseda luteola ✔ |
+
+Hits: google 10 shown, pfaf.org bar About 3,230 results, pfaf.org name search 0, old 8318, Lucene OR 8319, AND 1349, fuzzy 8319, auto 8319.
+
+===== Query 14: lavander (typo in a common name) =====
+
+Relevant (rule over PFAF data): Lavandula angustifolia = 2; another Lavandula or a plant called lavender = 1; 16 plants of 8322 are relevant.
+
+^ # ^ Google (site:pfaf.org) ^ pfaf.org search bar ^ old index ^ Lucene OR ^ Lucene auto ^
+| 1 | Lavandula angustifolia ✔✔ |  |  |  | Lavandula multifida ✔ |
+| 2 | lavandula (genus) ✔ |  |  |  | Oenothera lavandulifolia ✔ |
+| 3 | Lavandula stoechas ✔ |  |  |  | Lavandula angustifolia ✔✔ |
+| 4 | Lavandula multifida ✔ |  |  |  | Lavandula latifolia ✔ |
+| 5 | Lavandula dentata ✔ |  |  |  | Lavandula stoechas ✔ |
+
+Hits: google 9 shown, pfaf.org bar No results (suggests 'lavender'), pfaf.org name search 0, old 0, Lucene OR 0, AND 0, fuzzy 16, auto 16 (after the fuzzy fallback).
+
+===== Query 15: wild strawberry (common name, two words) =====
+
+Relevant (rule over PFAF data): Fragaria vesca = 2; another plant with 'strawberry' in a name = 1; 35 plants of 8322 are relevant.
+
+^ # ^ Google (site:pfaf.org) ^ pfaf.org search bar ^ old index ^ Lucene OR ^ Lucene auto ^
+| 1 | Fragaria bracteata ✔ | Fragaria bracteata ✔ | Fragaria ✔ | Fragaria virginiana subsp. glauca ✔ | Fragaria virginiana subsp. glauca ✔ |
+| 2 | Fragaria vesca ✔✔ | Fragaria vesca 'Semperflorens' ✔ | Fragaria bracteata ✔ | Fragaria x ananassa ✔ | Fragaria x ananassa ✔ |
+| 3 | [page] Fragaria vesca – Native Pl… | Fragaria virginiana subsp. glauca ✔ | Fragaria virginiana subsp. glauca ✔ | Fragaria moschata ✔ | Fragaria bracteata ✔ |
+| 4 | Fragaria virginiana subsp. glauca ✔ | Fragaria virginiana ✔ | Fragaria nubicola ✔ | Fragaria bracteata ✔ | Fragaria chiloensis ✔ |
+| 5 | Fragaria moschata ✔ | Fragaria x ananassa ✔ | Fragaria x ananassa ✔ | Fragaria chiloensis ✔ | Fragaria vesca 'Semperflorens' ✔ |
+
+Hits: google 9 shown, pfaf.org bar About 579 results, pfaf.org name search 1, old 1927, Lucene OR 2182, AND 47, fuzzy 4167, auto 2182.
+
+===== Summary: nDCG@10 per query =====
+
+^ Query ^ Google (site:pfaf.org) ^ pfaf.org search bar ^ pfaf.org search by name ^ old index ^ Lucene OR ^ Lucene AND ^ Lucene fuzzy ^ Lucene auto ^
+| 1. okra | 1.00 | 1.00 | 1.00 | 0.86 | 1.00 | 1.00 | 1.00 | 1.00 |
+| 2. silver fir | 0.49 | 0.59 | 0.74 | 0.82 | 0.93 | 1.00 | 0.93 | 1.00 |
+| 3. rosemary | 0.96 | 0.92 | 0.79 | 0.81 | 1.00 | 1.00 | 1.00 | 1.00 |
+| 4. nitrogen fixing hedge | 0.76 | 1.00 | 0.00 | 0.93 | 0.00 | 0.56 | 0.00 | 0.56 |
+| 5. edible fruit shade tolerant | 0.36 | 0.11 | 0.00 | 0.32 | 0.54 | 0.62 | 0.48 | 0.62 |
+| 6. wound healing poultice | 0.86 | 0.93 | 0.00 | 1.00 | 0.76 | 1.00 | 0.00 | 1.00 |
+| 7. rosmarnus | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | 0.00 | 1.00 | 1.00 |
+| 8. drought tolerant ground cover | 0.29 | 0.07 | 0.00 | 1.00 | 0.06 | 0.78 | 0.00 | 0.78 |
+| 9. plants for sore throat | 0.94 | 0.86 | 0.00 | 1.00 | 0.64 | 0.93 | 0.00 | 0.93 |
+| 10. edible plants for clay soil | 0.22 | 0.00 | 0.00 | 0.00 | 0.16 | 0.23 | 0.08 | 0.23 |
+| 11. edible leaves for salad | 0.42 | 0.43 | 0.00 | 0.69 | 0.50 | 0.93 | 0.38 | 0.93 |
+| 12. plants for cough | 0.94 | 0.84 | 0.00 | 1.00 | 0.80 | 1.00 | 0.14 | 1.00 |
+| 13. dye plants | 0.87 | 0.47 | 0.00 | 1.00 | 0.93 | 0.93 | 0.56 | 0.93 |
+| 14. lavander | 0.89 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.91 | 0.91 |
+| 15. wild strawberry | 0.68 | 0.70 | 0.36 | 0.82 | 0.87 | 0.88 | 0.87 | 0.88 |
+| **mean, queries 1-10 (used to find the problems)** | **0.69** | **0.65** | **0.25** | **0.67** | **0.51** | **0.71** | **0.45** | **0.81** |
+| **mean, queries 11-15 (held-out test set)** | **0.76** | **0.49** | **0.07** | **0.70** | **0.62** | **0.75** | **0.57** | **0.93** |
+| **mean, all 15 queries** | **0.71** | **0.59** | **0.19** | **0.68** | **0.55** | **0.72** | **0.49** | **0.85** |
+
+===== Summary: means over queries 1-10 (used to find the problems) =====
+
+^ System ^ P@5 ^ P@10 ^ nDCG@10 ^
+| Google (site:pfaf.org) | 0.46 | 0.48 | 0.69 |
+| pfaf.org search bar | 0.48 | 0.42 | 0.65 |
+| pfaf.org search by name | 0.18 | 0.10 | 0.25 |
+| old index | 0.62 | 0.54 | 0.67 |
+| Lucene OR | 0.40 | 0.36 | 0.51 |
+| Lucene AND | 0.64 | 0.58 | 0.71 |
+| Lucene fuzzy | 0.26 | 0.20 | 0.45 |
+| Lucene auto | 0.66 | 0.59 | 0.81 |
+
+===== Summary: means over queries 11-15 (held-out test set) =====
+
+^ System ^ P@5 ^ P@10 ^ nDCG@10 ^
+| Google (site:pfaf.org) | 0.84 | 0.72 | 0.76 |
+| pfaf.org search bar | 0.56 | 0.50 | 0.49 |
+| pfaf.org search by name | 0.04 | 0.02 | 0.07 |
+| old index | 0.76 | 0.72 | 0.70 |
+| Lucene OR | 0.72 | 0.60 | 0.62 |
+| Lucene AND | 0.80 | 0.76 | 0.75 |
+| Lucene fuzzy | 0.64 | 0.58 | 0.57 |
+| Lucene auto | 1.00 | 0.96 | 0.93 |
+
+===== Summary: means over all 15 queries =====
+
+^ System ^ P@5 ^ P@10 ^ nDCG@10 ^
+| Google (site:pfaf.org) | 0.59 | 0.56 | 0.71 |
+| pfaf.org search bar | 0.51 | 0.45 | 0.59 |
+| pfaf.org search by name | 0.13 | 0.07 | 0.19 |
+| old index | 0.67 | 0.60 | 0.68 |
+| Lucene OR | 0.51 | 0.44 | 0.55 |
+| Lucene AND | 0.69 | 0.64 | 0.72 |
+| Lucene fuzzy | 0.39 | 0.33 | 0.49 |
+| Lucene auto | 0.77 | 0.71 | 0.85 |
+
+===== Summary: lecture measures, top 10 results (all systems) =====
+
+^ System ^ P@10 ^ R@10 ^ AP@10 ^
+| Google (site:pfaf.org) | 0.56 | 0.29 | 0.60 |
+| pfaf.org search bar | 0.45 | 0.27 | 0.53 |
+| pfaf.org search by name | 0.07 | 0.16 | 0.16 |
+| old index | 0.60 | 0.21 | 0.67 |
+| Lucene OR | 0.44 | 0.22 | 0.48 |
+| Lucene AND | 0.64 | 0.23 | 0.68 |
+| Lucene fuzzy | 0.33 | 0.33 | 0.45 |
+| Lucene auto | 0.71 | 0.34 | 0.82 |
+
+===== Summary: lecture measures, whole ranking (our systems) =====
+
+^ System ^ MAP ^ P11 (11-point) ^ R@100 ^ P (all returned) ^ R (all returned) ^ F1 (all returned) ^
+| old index | 0.53 | 0.53 | 0.36 | 0.12 | 0.83 | 0.18 |
+| Lucene OR | 0.46 | 0.48 | 0.32 | 0.11 | 0.86 | 0.17 |
+| Lucene AND | 0.60 | 0.60 | 0.37 | 0.50 | 0.73 | 0.51 |
+| Lucene fuzzy | 0.54 | 0.56 | 0.43 | 0.22 | 1.00 | 0.28 |
+| Lucene auto | 0.79 | 0.79 | 0.52 | 0.24 | 0.99 | 0.30 |
+
+===== Summary: average precision per query (our systems) =====
+
+^ Query ^ relevant ^ old index ^ Lucene OR ^ Lucene AND ^ Lucene fuzzy ^ Lucene auto ^
+| 1. okra | 2 | 1.00 | 1.00 | 1.00 | 1.00 | 1.00 |
+| 2. silver fir | 4 | 0.61 | 0.77 | 1.00 | 0.77 | 1.00 |
+| 3. rosemary | 7 | 0.86 | 1.00 | 1.00 | 1.00 | 1.00 |
+| 4. nitrogen fixing hedge | 95 | 0.63 | 0.24 | 0.82 | 0.20 | 0.81 |
+| 5. edible fruit shade tolerant | 720 | 0.36 | 0.38 | 0.28 | 0.40 | 0.37 |
+| 6. wound healing poultice | 844 | 0.54 | 0.54 | 0.07 | 0.32 | 0.58 |
+| 7. rosmarnus | 1 | 0.00 | 0.00 | 0.00 | 1.00 | 1.00 |
+| 8. drought tolerant ground cover | 321 | 0.67 | 0.38 | 0.73 | 0.28 | 0.74 |
+| 9. plants for sore throat | 259 | 0.69 | 0.40 | 0.86 | 0.17 | 0.85 |
+| 10. edible plants for clay soil | 755 | 0.08 | 0.22 | 0.30 | 0.21 | 0.30 |
+| 11. edible leaves for salad | 494 | 0.34 | 0.43 | 0.72 | 0.30 | 0.71 |
+| 12. plants for cough | 758 | 0.39 | 0.34 | 0.98 | 0.27 | 0.97 |
+| 13. dye plants | 1378 | 0.92 | 0.52 | 0.93 | 0.50 | 0.94 |
+| 14. lavander | 16 | 0.00 | 0.00 | 0.00 | 1.00 | 1.00 |
+| 15. wild strawberry | 35 | 0.84 | 0.75 | 0.39 | 0.73 | 0.65 |
+| **MAP, queries 1-10 (used to find the problems)** | | **0.54** | **0.49** | **0.61** | **0.54** | **0.76** |
+| **MAP, queries 11-15 (held-out test set)** | | **0.50** | **0.41** | **0.60** | **0.56** | **0.85** |
+| **MAP, all 15 queries** | | **0.53** | **0.46** | **0.60** | **0.54** | **0.79** |
+
+===== Summary: interpolated precision at 11 recall levels (our systems, mean over queries) =====
+
+^ Recall ^ old index ^ Lucene OR ^ Lucene AND ^ Lucene fuzzy ^ Lucene auto ^
+| 0.0 | 0.77 | 0.72 | 0.80 | 0.72 | 0.94 |
+| 0.1 | 0.73 | 0.62 | 0.70 | 0.63 | 0.88 |
+| 0.2 | 0.72 | 0.58 | 0.69 | 0.63 | 0.86 |
+| 0.3 | 0.69 | 0.55 | 0.67 | 0.62 | 0.85 |
+| 0.4 | 0.60 | 0.52 | 0.65 | 0.61 | 0.82 |
+| 0.5 | 0.57 | 0.50 | 0.59 | 0.59 | 0.81 |
+| 0.6 | 0.50 | 0.44 | 0.58 | 0.54 | 0.80 |
+| 0.7 | 0.48 | 0.40 | 0.56 | 0.51 | 0.77 |
+| 0.8 | 0.39 | 0.36 | 0.55 | 0.47 | 0.75 |
+| 0.9 | 0.22 | 0.33 | 0.54 | 0.45 | 0.73 |
+| 1.0 | 0.14 | 0.24 | 0.26 | 0.38 | 0.47 |
+
+===== Summary: time per query (ms, our systems) =====
+
+^ Query ^ old ^ Lucene OR ^ Lucene AND ^ Lucene fuzzy ^ Lucene auto ^
+| okra | 0.0 | 4.4 | 1.7 | 7.4 | 1.0 |
+| silver fir | 0.0 | 4.2 | 3.4 | 8.4 | 2.9 |
+| rosemary | 0.0 | 1.0 | 1.0 | 5.4 | 1.1 |
+| nitrogen fixing hedge | 0.4 | 2.6 | 2.2 | 11.7 | 6.4 |
+| edible fruit shade tolerant | 3.5 | 3.4 | 4.0 | 15.2 | 8.6 |
+| wound healing poultice | 0.3 | 1.3 | 1.4 | 11.2 | 2.4 |
+| rosmarnus | 0.0 | 0.3 | 0.3 | 3.8 | 4.2 |
+| drought tolerant ground cover | 1.9 | 2.6 | 2.6 | 15.6 | 4.7 |
+| plants for sore throat | 2.3 | 1.8 | 1.7 | 11.9 | 3.4 |
+| edible plants for clay soil | 5.0 | 2.9 | 5.2 | 13.7 | 8.1 |
+| edible leaves for salad | 2.5 | 1.9 | 2.0 | 10.6 | 3.5 |
+| plants for cough | 2.1 | 1.4 | 1.6 | 7.2 | 2.7 |
+| dye plants | 2.2 | 1.4 | 1.9 | 4.1 | 3.1 |
+| lavander | 0.0 | 0.4 | 0.3 | 4.6 | 4.4 |
+| wild strawberry | 0.5 | 1.1 | 1.1 | 8.0 | 2.0 |
+
+===== Summary: Lucene auto, weight of the 'all words' clause =====
+
+^ Boost ^ P@5 (1-10) ^ nDCG@10 (1-10) ^ P@5 (test) ^ nDCG@10 (test) ^
+| 1 | 0.60 | 0.72 | 0.96 | 0.91 |
+| 3 | 0.66 | 0.81 | 1.00 | 0.93 |
+| 10 | 0.66 | 0.81 | 1.00 | 0.93 |
+
+(✔ = relevant, ✔✔ = the best answer; [page] = a non-plant page of pfaf.org, counts as not relevant; (genus) = a genus page, judged by the best plant of the genus.)

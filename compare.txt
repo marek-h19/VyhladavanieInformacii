@@ -1,0 +1,300 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+Nov 23, 2026 6:59:32 PM org.apache.lucene.internal.vectorization.PanamaVectorizationProvider <init>
+INFO: Java vector incubator API enabled; uses preferredBitSize=512; FMA enabled
+===== Index size =====
+
+^ Index ^ Documents ^ On disk ^
+| old (own TF index) | 8322 | 17.8 MB |
+| new (Lucene) | 8322 | 11.2 MB |
+
+
+===== Several words (OR) (bag of words) =====
+
+old index: 'edible fruit shade tolerant'
+new index: 'edible fruit shade tolerant'
+Lucene query (shortened): ''((latin_name:edible)^5.0 (common_name:edible)^4.0 (wiki_common_names:edible)^3.0 (wiki_title:edible)^2.0 (synonyms:edible)^2.0 (other_names:edible)^1.5 (family:''
+
+^ # ^ old index ^ new index (Lucene) ^
+| 1 | Podocarpus salignus | Averrhoa carambola (39.98) |
+| 2 | Podocarpus alpinus | Lardizabala biternata (33.10) |
+| 3 | Rubus adenotrichus | Actinidia deliciosa (31.87) |
+| 4 | Pyrus pyrifolia culta | Cirsium edule (30.56) |
+| 5 | Escontria chiotilla | Ficus carica (29.87) |
+| 6 | Poraqueiba sericea | Pandanus conoideus (23.92) |
+| 7 | Pyrus macrostipes | Garcinia mangostana (23.56) |
+| 8 | Pyrus maximowicziana | Hylocereus undatus (23.10) |
+| 9 | Pyrus glabra | Decaisnea fargesii (22.71) |
+| 10 | Pyrus faurei | Passiflora edulis (22.70) |
+
+===== Several words (AND) (Boolean AND) =====
+
+old index: 'edible fruit shade tolerant'
+new index: 'edible fruit shade tolerant' ({'operator': 'and'})
+Lucene query (shortened): ''+((latin_name:edible)^5.0 (common_name:edible)^4.0 (wiki_common_names:edible)^3.0 (wiki_title:edible)^2.0 (synonyms:edible)^2.0 (other_names:edible)^1.5 (family''
+
+^ # ^ old index ^ new index (Lucene) ^
+| 1 | Podocarpus salignus | Averrhoa carambola (39.98) |
+| 2 | Podocarpus alpinus | Lardizabala biternata (33.10) |
+| 3 | Rubus adenotrichus | Actinidia deliciosa (31.87) |
+| 4 | Pyrus pyrifolia culta | Ficus carica (29.87) |
+| 5 | Escontria chiotilla | Garcinia mangostana (23.56) |
+| 6 | Poraqueiba sericea | Hylocereus undatus (23.10) |
+| 7 | Pyrus macrostipes | Decaisnea fargesii (22.71) |
+| 8 | Pyrus maximowicziana | Passiflora edulis (22.70) |
+| 9 | Pyrus glabra | Musa acuminata (22.61) |
+| 10 | Pyrus faurei | Diospyros digyna (21.68) |
+
+===== Common name from Wikipedia (wiki_common_names, wiki_title) =====
+
+old index: 'silver fir'
+new index: 'silver fir'
+Lucene query (shortened): ''((latin_name:silver)^5.0 (common_name:silver)^4.0 (wiki_common_names:silver)^3.0 (wiki_title:silver)^2.0 (synonyms:silver)^2.0 (other_names:silver)^1.5 (family:''
+
+^ # ^ old index ^ new index (Lucene) ^
+| 1 | Abies alba | Abies alba (56.91) |
+| 2 | Abies amabilis | Abies amabilis (47.40) |
+| 3 | Abies firma | Abies lasiocarpa (44.72) |
+| 4 | Rubus parcifrondifer | Pseudotsuga menziesii (40.14) |
+| 5 | Abies nordmanniana | Cylindropuntia echinocarpa (39.57) |
+| 6 | Abies magnifica | Abies grandis (37.53) |
+| 7 | Miscanthus sinensis | Abies pindrow (37.15) |
+| 8 | Abies lasiocarpa | Abies balsamea (35.56) |
+| 9 | Abies grandis | Abies veitchii (35.40) |
+| 10 | Ageratina occidentalis | Abies fraseri (33.85) |
+
+===== Phrase (Phrase) =====
+
+old index: 'nitrogen fixing'
+new index: '"nitrogen fixing"'
+Lucene query (shortened): ''(latin_name:"nitrogen fixing")^5.0 (common_name:"nitrogen fixing")^4.0 (wiki_common_names:"nitrogen fixing")^3.0 (wiki_title:"nitrogen fixing")^2.0 (synonyms:"n''
+
+^ # ^ old index ^ new index (Lucene) ^
+| 1 | Ornithopus sativus | Melilotus albus (22.26) |
+| 2 | Coriaria myrtifolia | Vicia sativa (15.26) |
+| 3 | Inga insignis | Vicia sativa leucosperma (15.26) |
+| 4 | Dalbergia cochinchinensis | Azolla pinnata (11.53) |
+| 5 | Coriaria microphylla | Psophocarpus tetragonolobus (11.33) |
+| 6 | Coriaria sarmentosa | Medicago sativa (11.30) |
+| 7 | Chamaecytisus albus | Erythrina edulis (9.65) |
+| 8 | Coriaria sinica | Vicia villosa (9.60) |
+| 9 | Coriaria ruscifolia | Vigna hosei (9.60) |
+| 10 | Vicia faba equina | Vigna mungo (9.36) |
+
+===== Phrase with slop (Phrase (slop 2)) =====
+
+old index: 'wound healing'
+new index: '"wound healing"~2'
+Lucene query (shortened): ''(latin_name:"wound healing"~2)^5.0 (common_name:"wound healing"~2)^4.0 (wiki_common_names:"wound healing"~2)^3.0 (wiki_title:"wound healing"~2)^2.0 (synonyms:"w''
+
+^ # ^ old index ^ new index (Lucene) ^
+| 1 | Croton salutaris | Pterocarpus erinaceus (6.31) |
+| 2 | Croton palanostigma | Dioscorea esculenta (5.41) |
+| 3 | Croton lechleri | Dioscorea cayennensis (5.26) |
+| 4 | Vasconcellea x heilbornii | Dioscorea trifida (5.18) |
+| 5 | Anogeissus leiocarpa | Anogeissus leiocarpa (5.12) |
+| 6 | Guibourtia coleosperma | Dioscorea alata (4.90) |
+| 7 | Aristolochia clematitis | Dioscorea bulbifera (4.27) |
+| 8 | Hydrilla verticillata | Guibourtia coleosperma (3.24) |
+| 9 | Geranium lucidum | Plantago major (3.21) |
+| 10 | Aloe macrosiphon | Geranium lucidum (3.13) |
+
+===== Common name (AND) (Boolean AND on names) =====
+
+old index: 'silver fir'
+new index: 'silver fir' ({'operator': 'and'})
+Lucene query (shortened): ''+((latin_name:silver)^5.0 (common_name:silver)^4.0 (wiki_common_names:silver)^3.0 (wiki_title:silver)^2.0 (synonyms:silver)^2.0 (other_names:silver)^1.5 (family''
+
+^ # ^ old index ^ new index (Lucene) ^
+| 1 | Abies alba | Abies alba (56.91) |
+| 2 | Abies amabilis | Abies amabilis (47.40) |
+| 3 | Abies firma | Abies grandis (37.53) |
+| 4 | Rubus parcifrondifer | Abies pindrow (37.15) |
+| 5 | Abies nordmanniana | Abies veitchii (35.40) |
+| 6 | Abies magnifica | Abies delavayi (24.97) |
+| 7 | Miscanthus sinensis | Abies veitchii sikokiana (24.73) |
+| 8 | Abies lasiocarpa | Picea smithiana (7.96) |
+| 9 | Abies grandis |  |
+| 10 | Ageratina occidentalis |  |
+
+===== Typo in a name (Fuzzy) =====
+
+old index: 'rosmarinus offcinalis'
+new index: 'rosmarinus offcinalis' ({'fuzzy': True})
+Lucene query (shortened): ''((latin_name:rosmarinus~1)^5.0 (common_name:rosmarinus~1)^4.0 (wiki_common_names:rosmarinus~1)^3.0 (wiki_title:rosmarinus~1)^2.0 (synonyms:rosmarinus~1)^2.0 (ot''
+
+^ # ^ old index ^ new index (Lucene) ^
+| 1 | Rosmarinus officinalis | Rosmarinus officinalis (85.42) |
+| 2 | Thymus piperella | Copaifera officinalis (24.11) |
+| 3 |  | Melissa officinalis (23.24) |
+| 4 |  | Melilotus officinalis (21.05) |
+| 5 |  | Althaea officinalis (19.93) |
+| 6 |  | Calendula officinalis (19.93) |
+| 7 |  | Saponaria officinalis (19.93) |
+| 8 |  | Sanguisorba officinalis (19.73) |
+| 9 |  | Cinchona officinalis (19.42) |
+| 10 |  | Buddleia officinalis (17.24) |
+
+===== Typo in the only word (Fuzzy) =====
+
+old index: 'rosmarnus'
+new index: 'rosmarnus' ({'fuzzy': True})
+Lucene query (shortened): ''(latin_name:rosmarnus~1)^5.0 (common_name:rosmarnus~1)^4.0 (wiki_common_names:rosmarnus~1)^3.0 (wiki_title:rosmarnus~1)^2.0 (synonyms:rosmarnus~1)^2.0 (other_na''
+
+^ # ^ old index ^ new index (Lucene) ^
+| 1 |  | Rosmarinus officinalis (37.31) |
+| 2 |  |  |
+| 3 |  |  |
+| 4 |  |  |
+| 5 |  |  |
+| 6 |  |  |
+| 7 |  |  |
+| 8 |  |  |
+| 9 |  |  |
+| 10 |  |  |
+
+===== Exclusion (Boolean NOT) =====
+
+old index: cannot express this query
+new index: 'nitrogen fixing -tree'
+Lucene query (shortened): ''((latin_name:nitrogen)^5.0 (common_name:nitrogen)^4.0 (wiki_common_names:nitrogen)^3.0 (wiki_title:nitrogen)^2.0 (synonyms:nitrogen)^2.0 (other_names:nitrogen)^''
+
+^ # ^ old index ^ new index (Lucene) ^
+| 1 |  | Melilotus albus (30.20) |
+| 2 |  | Vicia sativa leucosperma (24.89) |
+| 3 |  | Vicia sativa (24.62) |
+| 4 |  | Vigna mungo (17.98) |
+| 5 |  | Psophocarpus tetragonolobus (17.06) |
+| 6 |  | Vicia faba equina (16.37) |
+| 7 |  | Vicia faba minuta (16.37) |
+| 8 |  | Vicia villosa (16.09) |
+| 9 |  | Chamaecytisus albus (16.05) |
+| 10 |  | Lathyrus odoratus (15.65) |
+
+===== Prefix of a Latin name (Prefix/Wildcard) =====
+
+old index: cannot express this query
+new index: 'latin_name:abies*'
+Lucene query (shortened): ''(latin_name:abies*)^5.0''
+
+^ # ^ old index ^ new index (Lucene) ^
+| 1 |  | Abies alba (5.00) |
+| 2 |  | Abies amabilis (5.00) |
+| 3 |  | Abies balsamea (5.00) |
+| 4 |  | Abies cephalonica (5.00) |
+| 5 |  | Abies concolor (5.00) |
+| 6 |  | Abies delavayi (5.00) |
+| 7 |  | Abies firma (5.00) |
+| 8 |  | Abies fraseri (5.00) |
+| 9 |  | Abies grandis (5.00) |
+| 10 |  | Abies homolepis (5.00) |
+
+===== Plants of one family (Filter (family)) =====
+
+old index: 'fabaceae nitrogen fixing'
+new index: 'family:fabaceae nitrogen fixing'
+Lucene query (shortened): ''+(((latin_name:nitrogen)^5.0 (common_name:nitrogen)^4.0 (wiki_common_names:nitrogen)^3.0 (wiki_title:nitrogen)^2.0 (synonyms:nitrogen)^2.0 (other_names:nitrogen''
+
+^ # ^ old index ^ new index (Lucene) ^
+| 1 | Ornithopus sativus | Melilotus albus (30.20) |
+| 2 | Inga insignis | Vicia sativa leucosperma (24.89) |
+| 3 | Dalbergia cochinchinensis | Vicia sativa (24.62) |
+| 4 | Andira coriacea | Vigna hosei (21.35) |
+| 5 | Vicia faba equina | Vigna mungo (17.98) |
+| 6 | Vicia faba minuta | Trifolium incarnatum (17.81) |
+| 7 | Peteria scoparia | Medicago sativa (17.45) |
+| 8 | Parosella lanata | Erythrina edulis (17.29) |
+| 9 | Chamaecytisus albus | Psophocarpus tetragonolobus (17.06) |
+| 10 | Vicia hirticalycina | Sesbania grandiflora (16.90) |
+
+===== Edible and medicinal rating (Range (IntPoint)) =====
+
+old index: cannot express this query
+new index: 'edibility>=4 medicinal>=4'
+Lucene query (shortened): ''+*:* #edibility_rating:[4 TO 2147483647] #medicinal_rating:[4 TO 2147483647]''
+
+^ # ^ old index ^ new index (Lucene) ^
+| 1 |  | Aesculus spp (1.00) |
+| 2 |  | Allium sativum (1.00) |
+| 3 |  | Allium sativum ophioscorodon (1.00) |
+| 4 |  | Althaea officinalis (1.00) |
+| 5 |  | Arctium lappa (1.00) |
+| 6 |  | Arctium minus (1.00) |
+| 7 |  | Artocarpus altilis (1.00) |
+| 8 |  | Camellia sinensis (1.00) |
+| 9 |  | Camellia sinensis assamica (1.00) |
+| 10 |  | Cannabis sativa (1.00) |
+
+===== Hardiness zone and rating (Range (2 fields)) =====
+
+old index: cannot express this query
+new index: 'hardiness:6 edibility>=3 shade'
+Lucene query (shortened): ''+((latin_name:shade)^5.0 (common_name:shade)^4.0 (wiki_common_names:shade)^3.0 (wiki_title:shade)^2.0 (synonyms:shade)^2.0 (other_names:shade)^1.5 (family:shade''
+
+^ # ^ old index ^ new index (Lucene) ^
+| 1 |  | Trachystemon orientalis (5.77) |
+| 2 |  | Asarum splendens (5.23) |
+| 3 |  | Asarum caudatum (4.56) |
+| 4 |  | Viburnum farreri (4.47) |
+| 5 |  | Smilacina racemosa (4.45) |
+| 6 |  | Amelanchier interior (4.25) |
+| 7 |  | Galium odoratum (3.69) |
+| 8 |  | Claytonia parviflora ssp. parviflora (3.63) |
+| 9 |  | Ceanothus americanus (3.59) |
+| 10 |  | Hosta longipes (3.59) |
+
+===== Wikipedia category (Filter (category)) =====
+
+old index: cannot express this query
+new index: 'category:"medicinal plants" wound healing'
+Lucene query (shortened): ''+(((latin_name:wound)^5.0 (common_name:wound)^4.0 (wiki_common_names:wound)^3.0 (wiki_title:wound)^2.0 (synonyms:wound)^2.0 (other_names:wound)^1.5 (family:woun''
+
+^ # ^ old index ^ new index (Lucene) ^
+| 1 |  | Prunella vulgaris (14.75) |
+| 2 |  | Plantago major (5.18) |
+| 3 |  | Colocasia esculenta (2.74) |
+| 4 |  | Gloriosa superba (2.67) |
+| 5 |  | Saururus cernuus (2.59) |
+| 6 |  | Syzygium cumini (2.22) |
+| 7 |  | Uncaria tomentosa (1.88) |
+| 8 |  | Salvia officinalis (1.86) |
+| 9 |  | Jatropha curcas (1.80) |
+| 10 |  | Sanicula europaea (1.80) |
+
+===== IUCN status (Filter (status)) =====
+
+old index: cannot express this query
+new index: 'status:vu'
+Lucene query (shortened): ''+*:* #status:vu''
+
+^ # ^ old index ^ new index (Lucene) ^
+| 1 |  | Abies recurvata (1.00) |
+| 2 |  | Acacia koaia (1.00) |
+| 3 |  | Aconitum violaceum (1.00) |
+| 4 |  | Actinidia pilosula (1.00) |
+| 5 |  | Aesculus hippocastanum (1.00) |
+| 6 |  | Afzelia africana (1.00) |
+| 7 |  | Agathis dammara (1.00) |
+| 8 |  | Agathis macrophylla (1.00) |
+| 9 |  | Agathis moorei (1.00) |
+| 10 |  | Anacyclus pyrethrum (1.00) |
+
+===== Summary =====
+
+^ Query ^ Type ^ Hits old ^ Hits new ^ Overlap@10 ^ Time old (ms) ^ Time new (ms) ^
+| Several words (OR) | bag of words | 8318 | 8318 | 0 | 4.5 | 9.2 |
+| Several words (AND) | Boolean AND | 8318 | 1837 | 0 | 4.3 | 7.5 |
+| Common name from Wikipedia | wiki_common_names, wiki_title | 117 | 145 | 4 | 0.0 | 3.8 |
+| Phrase | Phrase | 901 | 123 | 0 | 0.3 | 2.6 |
+| Phrase with slop | Phrase (slop 2) | 247 | 78 | 3 | 0.1 | 2.0 |
+| Common name (AND) | Boolean AND on names | 117 | 8 | 3 | 0.1 | 1.5 |
+| Typo in a name | Fuzzy | 2 | 57 | 1 | 0.0 | 16.3 |
+| Typo in the only word | Fuzzy | 0 | 1 | 0 | 0.0 | 6.0 |
+| Exclusion | Boolean NOT | - | 471 | - | - | 3.6 |
+| Prefix of a Latin name | Prefix/Wildcard | - | 25 | - | - | 0.3 |
+| Plants of one family | Filter (family) | 914 | 580 | 0 | 0.4 | 1.9 |
+| Edible and medicinal rating | Range (IntPoint) | - | 36 | - | - | 0.7 |
+| Hardiness zone and rating | Range (2 fields) | - | 1238 | - | - | 1.9 |
+| Wikipedia category | Filter (category) | - | 55 | - | - | 3.5 |
+| IUCN status | Filter (status) | - | 94 | - | - | 0.4 |
+
+(old index: IDF 'smooth'; hits = documents matching the query; '-' = the old index cannot express the query)

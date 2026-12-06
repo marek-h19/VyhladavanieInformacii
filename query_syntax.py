@@ -89,6 +89,26 @@ def fuzzify(text):
     return " ".join(out)
 
 
+# Lucene's default English stop words (EnglishAnalyzer): the prose fields drop them while the
+# name fields (StandardAnalyzer) keep them, so in an AND query a word like "for" would have
+# to be found in a name and the query would return nothing.
+STOPWORDS = frozenset("a an and are as at be but by for if in into is it no not of on or such "
+                      "that the their then there these they this to was will with".split())
+
+
+def drop_stopwords(text):
+    """Remove stop words that stand alone ("plants for sore throat" -> "plants sore throat").
+    Operators (AND OR NOT), phrases, fields, wildcards and +/- terms are kept. If only stop
+    words are left, the text is returned unchanged."""
+    kept = []
+    for token in re.findall(r'"[^"]*"(?:~\d+)?|\S+', text):
+        word = re.fullmatch(r"[^\W\d_]+", token)
+        if word and token.lower() in STOPWORDS and token not in ("AND", "OR", "NOT"):
+            continue
+        kept.append(token)
+    return " ".join(kept) if kept else text
+
+
 def parse_hardiness(value):
     """USDA hardiness text -> (min zone, max zone) or None ("5-9" -> (5, 9), "7" -> (7, 7),
     "Coming soon" -> None)."""

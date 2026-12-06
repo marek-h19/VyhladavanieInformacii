@@ -123,6 +123,8 @@ class SparkPipelineTests(unittest.TestCase):
                 text = DUMP.split("  <page>")[0] + "".join(chunk) + "</mediawiki>\n"
                 with open(os.path.join(parts, f"part{number}.xml.bz2"), "wb") as f:
                     f.write(bz2.compress(text.encode("utf-8")))
+            with open(os.path.join(parts, "part2_not_found.xml.bz2"), "wb") as f:
+                f.write(b"<html>404 Not Found</html>\n")       # an error page saved as a dump file
             cls.wiki_parts = os.path.join(root, "wiki_parts")
             spark_wiki.main([parts, "--plants", cls.plants_path, "--out", cls.wiki_parts,
                              "--master", "local[2]", "--reader", "python"])
@@ -177,11 +179,16 @@ class SparkPipelineTests(unittest.TestCase):
         for folder in (other_dir, self.wiki_dir):
             with open(os.path.join(folder, "dump_stats.json"), encoding="utf-8") as f:
                 stats = json.load(f)
-            counts.append({k: v for k, v in stats.items() if k not in ("seconds", "dump_mb")})
+            counts.append({k: v for k, v in stats.items()
+                           if k not in ("seconds", "dump_mb", "broken_files")})
         self.assertEqual(counts[0], counts[1])
 
     def test_dump_split_into_parts_gives_same_result(self):
         self.same_wiki_output(self.wiki_parts)
+
+    def test_damaged_dump_file_is_skipped_and_reported(self):
+        with open(os.path.join(self.wiki_parts, "dump_stats.json"), encoding="utf-8") as f:
+            self.assertEqual(json.load(f)["broken_files"], 1)
 
     @unittest.skipIf(os.name == "nt", "the hadoop reader needs winutils on Windows")
     def test_hadoop_reader_gives_same_result(self):

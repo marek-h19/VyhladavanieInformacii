@@ -1,0 +1,331 @@
+{
+ "_meta": {
+  "collected": "2026-11-30",
+  "how": {
+   "pfaf_name_search": "pfaf.org database search 'Search by name' (field txtword); matches the text inside Latin and common names, returns plants alphabetically by Latin name",
+   "pfaf_site_search": "search box at the top of pfaf.org (Google Custom Search restricted to pfaf.org); top 10 results exactly as listed, 'total' is the result count shown by the engine"
+  },
+  "note_heldout": "the last 5 queries (edible leaves for salad ... wild strawberry) were added after the Lucene 'auto' mode was designed; they are the held-out test set"
+ },
+ "queries": {
+  "okra": {
+   "pfaf_name_search": {
+    "total": 2,
+    "top": [
+     "Abelmoschus esculentus",
+     "Abelmoschus moschatus"
+    ]
+   },
+   "pfaf_site_search": {
+    "total": "About 365 results",
+    "top": [
+     "/user/plant.aspx?latinname=Abelmoschus+esculentus",
+     "/user/Plant.aspx?LatinName=Abelmoschus_moschatus",
+     "/user/Plant.aspx?LatinName=Viola%20pinnata",
+     "/user/plant.aspx?latinname=capsicum",
+     "/user/Plant.aspx?LatinName=Opuntia%20erinacea",
+     "/user/Plant.aspx?LatinName=Viola_x_wittrockiana",
+     "/user/Plant.aspx?LatinName=Viola%20keiskei",
+     "/user/Plant.aspx?LatinName=Viola_sempervirens",
+     "/user/Plant.aspx?LatinName=Abelmoschus%20crinitus",
+     "/user/Plant.aspx?LatinName=Opuntia%20microdasys"
+    ]
+   }
+  },
+  "silver fir": {
+   "pfaf_name_search": {
+    "total": 2,
+    "top": [
+     "Abies alba",
+     "Abies amabilis"
+    ]
+   },
+   "pfaf_site_search": {
+    "total": "About 180 results",
+    "top": [
+     "/plants/abies-alba-silver-fir-an-edible-christmas-tree/",
+     "/user/Plant.aspx?LatinName=Abies+alba",
+     "/user/Plant.aspx?LatinName=Abies%20amabilis",
+     "/user/Plant.aspx?LatinName=Abies_amabilis",
+     "/user/Plant.aspx?LatinName=Abies+sibirica",
+     "/plants/category/christmas-plants/",
+     "/user/Plant.aspx?LatinName=Abies%20pindrow",
+     "/plants/2017/12/",
+     "/user/search_name.aspx?family=Pinaceae",
+     "/user/Plant.aspx?LatinName=Abies%20squamata"
+    ]
+   }
+  },
+  "rosemary": {
+   "pfaf_name_search": {
+    "total": 6,
+    "top": [
+     "Andromeda glaucophylla",
+     "Andromeda polifolia",
+     "Conradina verticillata",
+     "Ledum palustre",
+     "Poliomintha incana",
+     "Rosmarinus officinalis"
+    ]
+   },
+   "pfaf_site_search": {
+    "total": "About 168 results",
+    "top": [
+     "/user/Plant.aspx?LatinName=Rosmarinus+officinalis",
+     "/user/Plant.aspx?LatinName=Conradina%20verticillata",
+     "/user/Plant.aspx?LatinName=Ledum+palustre",
+     "/user/Plant.aspx?LatinName=Andromeda+polifolia",
+     "/user/Plant.aspx?LatinName=Conradina_verticillata",
+     "/user/Plant.aspx?LatinName=Poliomintha",
+     "/user/Plant.aspx?LatinName=Andromeda+glaucophylla",
+     "/user/Plant.aspx?LatinName=Andromeda_polifolia",
+     "/user/Plant.aspx?LatinName=Andromeda_glaucophylla",
+     "/user/Plant.aspx?LatinName=Poliomintha%20incana"
+    ]
+   }
+  },
+  "nitrogen fixing hedge": {
+   "pfaf_name_search": {
+    "total": 0,
+    "top": []
+   },
+   "pfaf_site_search": {
+    "total": "About 223 results",
+    "top": [
+     "/user/Plant.aspx?LatinName=Genista+hispanica",
+     "/user/Plant.aspx?LatinName=Elaeagnus+Multiflora",
+     "/user/Plant.aspx?LatinName=Colutea+istria",
+     "/user/plant.aspx?latinname=elaeagnus+umbellata",
+     "/user/Plant.aspx?LatinName=Caragana+Arborescens",
+     "/user/plant.aspx?latinname=ulex+europaeus",
+     "/user/Plant.aspx?LatinName=Acacia%20verticillata",
+     "/user/plant.aspx?latinname=Alnus+glutinosa",
+     "/user/Plant.aspx?LatinName=Calicotome+villosa",
+     "/user/Plant.aspx?LatinName=Caragana%20jubata"
+    ]
+   }
+  },
+  "edible fruit shade tolerant": {
+   "pfaf_name_search": {
+    "total": 0,
+    "top": []
+   },
+   "pfaf_site_search": {
+    "total": "About 3,880 results",
+    "top": [
+     "/user/cmspage.aspx?pageid=74",
+     "/plants/planting-for-a-mediterranean-future-use-the-pfaf-database-to-choose-climate-ready-edibles/",
+     "/user/Plant.aspx?LatinName=Prumnopitys%20andina",
+     "/user/Plant.aspx?LatinName=Ribes%20luridum",
+     "/user/Plant.aspx?LatinName=Ribes%20ambiguum",
+     "/user/cmspage.aspx?pageid=90",
+     "/user/cmspage.aspx?pageid=83",
+     "/user/cmspage.aspx?pageid=35",
+     "/user/Plant.aspx?LatinName=Gaillardia",
+     "/user/Plant.aspx?LatinName=Lonicera%20angustifolia"
+    ]
+   }
+  },
+  "wound healing poultice": {
+   "pfaf_name_search": {
+    "total": 0,
+    "top": []
+   },
+   "pfaf_site_search": {
+    "total": "About 42 results",
+    "top": [
+     "/user/Plant.aspx?LatinName=Symphytum+off",
+     "/user/Plant.aspx?LatinName=Geranium_viscosissimum",
+     "/user/Plant.aspx?LatinName=Ferocactus%20viridescens",
+     "/user/Plant.aspx?LatinName=Dysphania_anthelmintica",
+     "/user/plant.aspx?LatinName=Zea+m",
+     "/USER/Plant.aspx?LatinName=Erodium%20texanum",
+     "/user/family.aspx",
+     "/user/plant.aspx?latinname=plantago+major",
+     "/user/Plant.aspx?LatinName=Grusonia%20clavata",
+     "/user/Plant.aspx?LatinName=Descurainia+incana"
+    ]
+   }
+  },
+  "rosmarnus": {
+   "pfaf_name_search": {
+    "total": 0,
+    "top": []
+   },
+   "pfaf_site_search": {
+    "total": "About 66 results",
+    "top": [
+     "/user/Plant.aspx?LatinName=Rosmarinus+officinalis",
+     "/native/rosmarinus-officinalis/",
+     "/user/Plant.aspx?LatinName=Salvia+rosmarinus",
+     "/user/Plant.aspx?LatinName=Rosmarinus+officinalis+prostratus",
+     "/user/Plant.aspx?LatinName=Thymus%20piperella",
+     "/user/cmspage.aspx?pageid=259",
+     "/user/cmspage.aspx?pageid=211",
+     "/user/groundcovertxt.html",
+     "/plants/planting-for-a-mediterranean-future-use-the-pfaf-database-to-choose-climate-ready-edibles/",
+     "/native/page/66/"
+    ]
+   }
+  },
+  "drought tolerant ground cover": {
+   "pfaf_name_search": {
+    "total": 0,
+    "top": []
+   },
+   "pfaf_site_search": {
+    "total": "About 1,090 results",
+    "top": [
+     "/user/cmspage.aspx?pageid=258",
+     "/user/cmspage.aspx?pageid=81",
+     "/user/cmspage.aspx?pageid=261",
+     "/user/cmspage.aspx?pageid=256",
+     "/user/cmspage.aspx?pageid=250",
+     "/user/cmspage.aspx?pageid=372",
+     "/user/Plant.aspx?LatinName=Aurinia+saxatilis",
+     "/user/plant.aspx?latinname=Pachyphragma+macrophylla",
+     "/plants/planting-for-a-mediterranean-future-use-the-pfaf-database-to-choose-climate-ready-edibles/",
+     "/user/groundcovertxt.html"
+    ]
+   }
+  },
+  "plants for sore throat": {
+   "pfaf_name_search": {
+    "total": 0,
+    "top": []
+   },
+   "pfaf_site_search": {
+    "total": "About 287 results",
+    "top": [
+     "/user/Plant.aspx?LatinName=Daphne+odora",
+     "/user/medicinaluses.aspx",
+     "/user/Plant.aspx?LatinName=Ciliosemina+pedunculata",
+     "/user/Plant.aspx?LatinName=trema",
+     "/user/Plant.aspx?LatinName=Rohdea%20japonica",
+     "/User/Plant.aspx?LatinName=Commelina%20communis",
+     "/user/Plant.aspx?LatinName=Andrographis+paniculata",
+     "/user/Plant.aspx?LatinName=Gentiana%20scabra",
+     "/User/Plant.aspx?LatinName=Satureja%20spicigera",
+     "/user/Plant.aspx?LatinName=Copaifera%20officinalis"
+    ]
+   }
+  },
+  "edible plants for clay soil": {
+   "pfaf_name_search": {
+    "total": 0,
+    "top": []
+   },
+   "pfaf_site_search": {
+    "total": "About 15,300 results",
+    "top": [
+     "/user/Plant.aspx?LatinName=Pyrus%20acidula",
+     "/user/Plant.aspx?LatinName=Crataegus%20atrosanguinea",
+     "/plants/planting-for-a-mediterranean-future-use-the-pfaf-database-to-choose-climate-ready-edibles/",
+     "/user/Plant.aspx?LatinName=Rubus%20magnificus",
+     "/user/cmspage.aspx?pageid=154",
+     "/user/Plant.aspx?LatinName=Amelanchier_pallida",
+     "/user/shop.aspx",
+     "/user/Plant.aspx?LatinName=Scorzonera%20virgata",
+     "/user/Plant.aspx?LatinName=Crataegus%20subvillosa",
+     "/user/Plant.aspx?LatinName=Rubus%20vestervicensis"
+    ]
+   }
+  },
+  "edible leaves for salad": {
+   "pfaf_name_search": {
+    "total": 0,
+    "top": []
+   },
+   "pfaf_site_search": {
+    "total": "About 1,070 results",
+    "top": [
+     "/user/cmspage.aspx?pageid=37",
+     "/user/cmspage.aspx?pageid=39",
+     "/user/plant.aspx?LatinName=Sanguisorba+minor",
+     "/user/plant.aspx?LatinName=Valerianella+eriocarpa",
+     "/user/cmspage.aspx?pageid=72",
+     "/user/plant.aspx?LatinName=Lactuca+sativa",
+     "/user/plant.aspx?LatinName=Eruca",
+     "/user/plant.aspx?latinname=valerianella+locusta",
+     "/user/cmspage.aspx?pageid=84",
+     "/user/Plant.aspx?LatinName=Cotyledon"
+    ]
+   }
+  },
+  "plants for cough": {
+   "pfaf_name_search": {
+    "total": 0,
+    "top": []
+   },
+   "pfaf_site_search": {
+    "total": "About 1,160 results",
+    "top": [
+     "/user/Plant.aspx?LatinName=marrubium+vulgare",
+     "/user/Plant.aspx?LatinName=Disporopsis",
+     "/user/Plant.aspx?LatinName=Pilosella%20officinarum",
+     "/User/Plant.aspx?LatinName=Solanecio",
+     "/user/Plant.aspx?LatinName=Pilosella",
+     "/user/Plant.aspx?LatinName=Carapichea+ipecacuanha",
+     "/user/Plant.aspx?LatinName=Pinguicula+vulgaris",
+     "/user/Plant.aspx?LatinName=Carmona",
+     "/user/Plant.aspx?LatinName=Platycodon+grandiflorus",
+     "/USER/Plant.aspx?LatinName=Sphagneticola%20trilobata"
+    ]
+   }
+  },
+  "dye plants": {
+   "pfaf_name_search": {
+    "total": 0,
+    "top": []
+   },
+   "pfaf_site_search": {
+    "total": "About 3,230 results",
+    "top": [
+     "/user/Plant.aspx?LatinName=Indigofera+tinctoria",
+     "/user/otheruses.aspx",
+     "/user/Plant.aspx?LatinName=Isatis+tinctoria",
+     "/user/cmspage.aspx?pageid=252",
+     "/user/Plant.aspx?LatinName=Indigofera+anil",
+     "/user/Plant.aspx?LatinName=Caesalpinia+sappan",
+     "/user/Plant.aspx?LatinName=Syringa+vulgaris",
+     "/user/cmspage.aspx?pageid=259",
+     "/User/Plant.aspx?LatinName=Alkanna%20tinctoria",
+     "/user/Plant.aspx?LatinName=Maclu"
+    ]
+   }
+  },
+  "lavander": {
+   "pfaf_name_search": {
+    "total": 0,
+    "top": []
+   },
+   "pfaf_site_search": {
+    "total": "No results (suggests 'lavender')",
+    "top": []
+   }
+  },
+  "wild strawberry": {
+   "pfaf_name_search": {
+    "total": 1,
+    "top": [
+     "Fragaria vesca"
+    ]
+   },
+   "pfaf_site_search": {
+    "total": "About 579 results",
+    "top": [
+     "/user/Plant.aspx?LatinName=Fragaria%20bracteata",
+     "/user/plant.aspx?latinname=Fragaria+vesca+%27Semperflorens%27",
+     "/user/Plant.aspx?LatinName=Fragaria+virginiana+subsp.+glauca",
+     "/user/Plant.aspx?LatinName=Fragaria%20virginiana",
+     "/user/Plant.aspx?LatinName=Fragaria+x",
+     "/native/fragaria-vesca/",
+     "/user/Plant.aspx?LatinName=Fragaria%20moschata",
+     "/user/Plant.aspx?LatinName=Fragaria",
+     "/user/Plant.aspx?LatinName=Ugni_molinae",
+     "/user/Plant.aspx?LatinName=Blitum+capitatum"
+    ]
+   }
+  }
+ }
+}

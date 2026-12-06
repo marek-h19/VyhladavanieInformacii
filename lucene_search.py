@@ -4,6 +4,7 @@ lucene_search.py - the application on top of the Lucene index (build + search).
     python lucene_search.py build                       # data/joined/plants_wiki.tsv -> data/index_lucene
     python lucene_search.py search "silver fir"         # OR (default), ranked by BM25
     python lucene_search.py search "edible fruit shade" --mode and
+    python lucene_search.py search "plants for sore throat" --mode auto   # any word, all words first
     python lucene_search.py search '"nitrogen fixing" family:Fabaceae edibility>=3'
     python lucene_search.py search "rosmarinus offcinalis" --fuzzy
     python lucene_search.py search                      # interactive prompt
@@ -28,6 +29,8 @@ def print_results(outcome, with_query=False):
     if with_query:
         print(f"  query: {outcome['query']}")
     print(f"  {outcome['hits']} hits")
+    if outcome.get("fuzzy_fallback"):
+        print("  (no exact match - showing results for similar spellings)")
     for item in outcome["results"]:
         wiki = f"  | wiki: {item['wiki_title']}" if item["wiki_title"] else ""
         print(f"{item['rank']:>3}. {item['score']:7.3f}  {item['latin_name']}  |  "
@@ -56,8 +59,9 @@ def main(argv=None):
     p_search = sub.add_parser("search", help="ranked search (interactive without a query)")
     p_search.add_argument("query", nargs="?")
     p_search.add_argument("-k", type=int, default=10)
-    p_search.add_argument("--mode", choices=["or", "and"], default="or",
-                          help="default operator between words (default or)")
+    p_search.add_argument("--mode", choices=["or", "and", "auto"], default="or",
+                          help="or = any word, and = all words, auto = any word but all words "
+                               "first (and a typo is repaired when nothing matches); default or")
     p_search.add_argument("--fuzzy", action="store_true", help="allow one typo per word (word~1)")
     p_search.add_argument("--explain", action="store_true", help="show the query and BM25 explanation")
     p_search.add_argument("--index", default=INDEX_DIR)

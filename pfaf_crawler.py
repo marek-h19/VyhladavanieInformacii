@@ -1,4 +1,4 @@
-﻿"""
+"""
 pfaf_crawler.py - internal-link crawler for https://pfaf.org
 
 Loop
